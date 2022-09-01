@@ -1,3 +1,10 @@
+# How to configure
+
+The loading order of styles is：
+
+1. `$profileDir/outline.css`
+2. Plugin advanced setting: `User Style`
+
 # Panel structure
 
 ```
